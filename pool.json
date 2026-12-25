@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-25T14:43:26.913Z",
-  "cursor": 4213,
+  "updatedAt": "2026-12-25T20:08:10.308Z",
+  "cursor": 4273,
   "proxies": [
     {
-      "url": "http://159.203.61.169:3128",
-      "latencyMs": 133,
+      "url": "http://198.199.86.11:3128",
+      "latencyMs": 66,
       "anon": "anonymous",
-      "checkedAt": "2026-12-25T14:43:26.913Z"
-    },
-    {
-      "url": "http://198.199.86.11:8080",
-      "latencyMs": 139,
-      "anon": "anonymous",
-      "checkedAt": "2026-12-25T14:43:26.913Z"
+      "checkedAt": "2026-12-25T20:08:10.307Z"
     },
     {
       "url": "http://209.97.150.167:3128",
-      "latencyMs": 154,
+      "latencyMs": 73,
       "anon": "anonymous",
-      "checkedAt": "2026-12-25T14:43:26.913Z"
+      "checkedAt": "2026-12-25T20:08:10.308Z"
+    },
+    {
+      "url": "http://159.203.61.169:3128",
+      "latencyMs": 159,
+      "anon": "anonymous",
+      "checkedAt": "2026-12-25T20:08:10.308Z"
     },
     {
       "url": "http://134.209.29.120:3128",
-      "latencyMs": 530,
+      "latencyMs": 466,
       "anon": "anonymous",
-      "checkedAt": "2026-12-25T14:43:26.913Z"
+      "checkedAt": "2026-12-25T20:08:10.308Z"
     },
     {
       "url": "http://161.35.70.249:8080",
-      "latencyMs": 567,
+      "latencyMs": 502,
       "anon": "anonymous",
-      "checkedAt": "2026-12-25T14:43:26.913Z"
+      "checkedAt": "2026-12-25T20:08:10.308Z"
     }
   ]
 }
